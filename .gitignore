@@ -46,3 +46,5 @@ artifacts/*.pkl
 project_refactor.md
 frontend_imp.md
 .gitignore
+.vercel
+.env*
