@@ -1,5 +1,7 @@
 # Fitness Tracker Analysis
 
+**Case study:** [precisionmechanism.dev/projects/fitness-tracker-analysis](https://precisionmechanism.dev/projects/fitness-tracker-analysis)
+
 **Live site:** [fitness-tracker-analytics.vercel.app](https://fitness-tracker-analytics.vercel.app)
 
 A batch pipeline that cleans synthetic fitness tracker data (steps, calories, heart rate, sleep, activity type), trains a few models on it, and serves the results as a static dashboard. No backend, no live API. The Python side runs once and writes files; the frontend just reads them.
